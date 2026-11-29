@@ -1,4 +1,4 @@
-<p align="center">
+I'm<p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Kartik. I'm getting really good at building ML systems. A painting of a graphics card overgrown with vines, flying on rocket boosters over a purple and orange mountain landscape at night, with an Om on the moon.">
 </p>
 
@@ -14,7 +14,7 @@ This GitHub is newer. More is on the way as I build and transfer.
 
 - **[unet-inference-client](https://github.com/21Kart28/unet-inference-client)**: Desktop app that runs CT segmentation models from one window, replacing a manual chain of terminal commands and shell scripts. It cut a model run from about 25 minutes to under 2, and a 24-person research team at Baylor College of Medicine / Texas Children's Hospital now uses it. Run one scan or a whole dataset, score results against ground truth, and compare two models case by case. Python, PySide6/Qt, MONAI Label.
 
-- **[depth-map](https://github.com/21Kart28/depth-map)**: Reflective journaling tool. It asks one open question at a time, has an LLM analyze the answer, and retrieves related past entries by embedding similarity, with a hand-labeled eval to measure retrieval quality. Next: a map of recurring themes linked to the entries they came from. FastAPI, SQLite, Claude API.
+- **[depth-map](https://github.com/21Kart28/depth-map)**: Reflective journaling tool. It asks one open question at a time, has an LLM analyze the answer, and retrieves related past entries by embedding similarity, with a hand-labeled eval to measure retrieval quality. Also featuring a map of recurring themes linked to the entries they came from. FastAPI, SQLite, Claude API.
 
 - **Pediatric prosthetic hand**: 3D-printed, child-sized hand where a MobileNet picks the grip on $50 of microcontrollers. I lead the student R&D team. Private for now.
 
