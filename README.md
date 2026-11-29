@@ -10,7 +10,7 @@ I like building AI systems end to end: the model, the software around it, and ge
 
 This GitHub is newer. More is on the way as I build and transfer.
 
-## Things I've built
+## Some Things I've built
 
 - **[unet-inference-client](https://github.com/21Kart28/unet-inference-client)**: Desktop app that runs CT segmentation models from one window, replacing a manual chain of terminal commands and shell scripts. It cut a model run from about 25 minutes to under 2, and a 24-person research team at Baylor College of Medicine / Texas Children's Hospital now uses it. Run one scan or a whole dataset, score results against ground truth, and compare two models case by case. Python, PySide6/Qt, MONAI Label.
 
