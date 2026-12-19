@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Kartik. I'm getting really good at building ML systems. A painting of a graphics card overgrown with vines, flying on rocket boosters over a purple and orange mountain landscape at night, with an Om on the moon.">
 </p>
 
-Cognitive Science (Machine Learning) with a CS minor at **UC San Diego**, class of 2028. I build AI systems end to end: the model, the software around it, and getting it working for the people who use it.
+Hi, I'm Kartikeya. I study Cognitive Science (Machine Learning) with a CS minor at **UC San Diego**, class of 2028. I build AI systems end to end: the model, the software around it, and getting it working for the people who use it.
 
 **Looking for Summer 2027 internships** in applied AI, forward-deployed engineering, and software engineering. U.S. citizen. 📫 [kartik.raj0230@gmail.com](mailto:kartik.raj0230@gmail.com)
 
