@@ -8,6 +8,7 @@ I'm Kartik, a third-year at UC San Diego studying cognitive science and machine 
 
 - **[unet-inference-client](https://github.com/21Kart28/unet-inference-client)**: desktop app that runs CT segmentation models from one window instead of a chain of terminal commands. Cut a model run from ~25 min to under 2, and a 24-person research team at Baylor College of Medicine / Texas Children's Hospital uses it. *Python, PySide6/Qt, MONAI Label.*
 - **[depth-map](https://github.com/21Kart28/depth-map)**: reflective-journaling tool designed to be used alongside a clinician. It asks one open question at a time from a rule-based question bank, then Claude tags the answer against a fixed theme codebook, reads its tone, and writes a short reflection and a follow-up question. Every reply is checked for advice, diagnosis words, reassurance and praise before it's saved. In progress: finding similar past entries and a map of recurring themes. *Python, FastAPI, SQLite, Claude API, 149 tests.*
+- **Pediatric prosthetic hand** *(in progress, prototype stage)*: I lead a 4-person student team building a 3D-printed prosthetic hand for kids. Built the C++17 firmware for an ESP32-S3: a 9-state controller on a 100 Hz loop turns muscle, camera, distance and force readings into commands for 3 servos. The control logic sits behind C++ interfaces, so grasps, sensor faults and emergency stops are unit-tested without a board attached. *C++17, ESP32-S3. Private for now.*
 
 When I'm not building:
 
